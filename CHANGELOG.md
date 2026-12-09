@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.0] - 2026-11-19
+
+- **expresspp CLI ready:** `expresspp init my-server --template starter` se ye template + saare packages ek command me; `CMakeLists.txt` me `.expresspp/deps.cmake` (OPTIONAL) include, `.expresspp/` gitignore me
+- Package versions: expresspp ^0.5.0 (fast routes), baaki latest
+- `install-deps.sh` wala tarika bhi waise hi chalta hai
+
 ## [0.2.0] - 2026-11-19
 
 - **Telegram bot** (cpp-telegram-bot-api): `services/telegram.service.*` (polling dev me, webhook production me, secret check) aur `bots/telegram.bot.*` (/start, /posts, /stats). `TELEGRAM_TOKEN` na ho to bot off.

@@ -94,6 +94,15 @@ my-server/
 
 ## Shuru kaise karein
 
+**Sabse aasaan: expresspp CLI** (npm jaisa):
+```bash
+expresspp init my-server --template starter   # ye template + saare packages (cache me build)
+cd my-server
+expresspp dev                                 # build + run + save pe restart
+```
+CLI nahi hai? `curl -fsSL https://raw.githubusercontent.com/Araham7/expresspp-cli/main/install.sh | bash`
+
+**Ya bina CLI ke** (packages system me install):
 ```bash
 # 1. ek baar: packages install (package zips deps/ me rakho)
 sudo ./scripts/install-deps.sh
